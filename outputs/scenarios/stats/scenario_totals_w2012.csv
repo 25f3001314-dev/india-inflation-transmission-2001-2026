@@ -1,0 +1,25 @@
+scenario,title,h,effect,lo,hi,missing_parts
+A,"Scenario A: oil +10%, rupee 2% weaker, domestic food +5%",3,2.3685997472726648,2.2139475025095257,2.523251992035804,
+A,"Scenario A: oil +10%, rupee 2% weaker, domestic food +5%",6,2.4663631462811035,2.239650942996357,2.69307534956585,
+A,"Scenario A: oil +10%, rupee 2% weaker, domestic food +5%",12,0.31653665191991587,0.04176851968660705,0.5913047841532246,
+A,"Scenario A: oil +10%, rupee 2% weaker, domestic food +5%",24,0.12193176781200644,-0.15175327653560106,0.3956168121596139,
+B,Scenario B: US Fed rate +1 pp,3,-0.03302286487471532,-0.29525238261492137,0.22920665286549072,
+B,Scenario B: US Fed rate +1 pp,6,-0.062362556020078314,-0.4163681969311228,0.29164308489096613,
+B,Scenario B: US Fed rate +1 pp,12,-0.5774137071898399,-1.1490744272436166,-0.0057529871360632034,
+B,Scenario B: US Fed rate +1 pp,24,-0.5096030768473948,-1.0980613858738337,0.078855232179044,
+C,"Scenario C: FPI equity outflow of ₹50,000 crore in a month",3,-0.18864488530878,-0.7479030275537524,0.3706132569361924,
+C,"Scenario C: FPI equity outflow of ₹50,000 crore in a month",6,0.07001171566567,-0.6733157043571625,0.8133391356885025,
+C,"Scenario C: FPI equity outflow of ₹50,000 crore in a month",12,-0.29962685678413,-0.8999322829047325,0.3006785693364726,
+C,"Scenario C: FPI equity outflow of ₹50,000 crore in a month",24,,,,"FPI outflow ₹50,000 cr"
+D,Scenario D: forex reserves 10% lower,3,0.11499011486486667,-0.14969444065384563,0.37967467038357894,
+D,Scenario D: forex reserves 10% lower,6,0.033315901777683794,-0.35657488030032475,0.4232066838556923,
+D,Scenario D: forex reserves 10% lower,12,0.11856317700952135,-0.33675581846731295,0.5738821724863556,
+D,Scenario D: forex reserves 10% lower,24,-0.27145132332784133,-0.8286637972933089,0.28576115063762614,
+E,Scenario E: monsoon failure (90% of LPA) + food supply shock (+5 pp),3,2.293,2.293,2.293,Monsoon 90% of LPA
+E,Scenario E: monsoon failure (90% of LPA) + food supply shock (+5 pp),6,2.293,2.293,2.293,Monsoon 90% of LPA
+E,Scenario E: monsoon failure (90% of LPA) + food supply shock (+5 pp),12,0.277916934044665,-1.0883350492723407,1.6441689173616707,
+E,Scenario E: monsoon failure (90% of LPA) + food supply shock (+5 pp),24,0.0,0.0,0.0,Monsoon 90% of LPA
+F,Scenario F: all adverse shocks together (A + B + C + D + E),3,2.261922111954036,1.639743277243933,2.884100946664139,Monsoon 90% of LPA
+F,Scenario F: all adverse shocks together (A + B + C + D + E),6,2.5073282077043793,1.6372161948392185,3.37744022056954,Monsoon 90% of LPA
+F,Scenario F: all adverse shocks together (A + B + C + D + E),12,-0.16402380099986763,-1.8031831648378647,1.4751355628381295,
+F,Scenario F: all adverse shocks together (A + B + C + D + E),24,-0.6591226323632297,-1.4838197615628823,0.165574496836423,"FPI outflow ₹50,000 cr; Monsoon 90% of LPA"

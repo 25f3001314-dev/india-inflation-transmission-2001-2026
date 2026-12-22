@@ -1,0 +1,8 @@
+factor,ridge_std_coef,lasso_std_coef,lasso_kept
+brent_yoy,0.009820213215717551,0.0,False
+global_food_yoy,0.0018189370856591912,0.0,False
+usdinr_yoy,0.006531119831479805,0.0,False
+repo_d12,0.004314566304113468,0.0,False
+fed_d12,-0.01214431470269265,-0.0,False
+freight_yoy,0.00435596863132448,0.0,False
+reserves_yoy,0.007964079894946836,0.0,False

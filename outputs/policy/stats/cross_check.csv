@@ -1,0 +1,40 @@
+check,saved,recomputed,match,source
+"Brent +10% part, 12 m",0.1894428714131249,0.18944287141312416,True,numpy OLS
+"Fed +1 pp (Scenario B), 12 m",-0.5774137071898399,-0.5774137071898388,True,numpy OLS
+"Reserves −10% (Scenario D), 12 m",0.1185631770095213,0.11856317700952092,True,numpy OLS
+"Rupee 2% part, 12 m",0.1270937805067909,0.12709378050679085,True,numpy OLS
+"Brent +10% part, 24 m",0.1046363528753124,0.10463635287531181,True,numpy OLS
+"Fed +1 pp (Scenario B), 24 m",-0.5096030768473948,-0.5096030768473949,True,numpy OLS
+"Reserves −10% (Scenario D), 24 m",-0.2714513233278413,-0.27145132332783967,True,numpy OLS
+"Rupee 2% part, 24 m",0.017295414936694,0.01729541493669533,True,numpy OLS
+"Food +5 pp × 36.753% (A, 3 m part)",1.83765,1.83765,True,MoSPI 12 Feb 2026
+Scenario A 3 m total = parts sum,1.9132497472726648,1.9132497472726646,True,addition
+Scenario F 6 m total = parts sum,2.051978207704379,2.0519782077043787,True,addition
+Excise cut direct CPI effect (pp),0.1910896926174972,0.1910896926174972,True,CEIC weights × Delhi prices
+"Nominal GDP, 4 quarters to 2026Q3 (₹ lakh crore)",363.6105,363.61056,True,FRED NGDPNSAXDCINQ in src_new.py
+Excise cost ₹1 lakh cr as % GDP,0.2750195153848117,0.2750195153848117,True,division
+"Food measure cost ₹20,000 cr as % GDP",0.0550039030769623,0.05500390307696234,True,division
+FX: $56 bn / $631.72 bn (%),8.864686886595328,8.864686886595328,True,last reserves value in data
+Repo +1 pp → credit growth 12 m,-2.155314368681333,-2.155314368681333,True,plain OLS
+Adverse case CPI,7.45418665,7.454186651919916,True,RBI 5.3% + parts
+Package 2 adverse CPI,6.279816803691251,6.279816805611167,True,hand sum
+Package 1 adverse CPI,6.089816803691251,6.089816805611168,True,hand sum
+Rate-only +100 bps adverse CPI,6.81418665,6.814186651919917,True,hand sum
+RBI QPM per 100 bps = 160/250,0.64,0.64,True,RBI Bulletin Oct 2024
+CPI Oct 2026 in our data vs news 6.09%,6.09,6.09,True,Onmanorama / ORF
+Repo in data Oct 2026 vs MPC 5.50%,5.5,5.5,True,DMI note Oct 2026
+Food share Oct 2026 (2024 weight) %,53.95,53.95267980295566,True,CPI arithmetic
+Non-food inflation Oct 2026 (2024 weight),4.43,4.433857416162032,True,CPI arithmetic
+"Package within case fuel cap, adverse CPI",6.32,6.318092011852897,True,model arithmetic
+City family adverse extra ₹/month,603.0,602.8275921359999,True,HCES 2023-24 arithmetic
+City family saved by mix (₹30k cap) ₹/month,318.0,317.9247235390851,True,HCES 2023-24 arithmetic
+Village saved ₹/month,187.0,187.3192839376942,True,HCES 2023-24 arithmetic
+Food +5% city ₹/month,555.0,555.4,True,HCES 2023-24 arithmetic
+EMI +25bp per ₹10 lakh,159.0,158.87475543899563,True,"loan arithmetic, 20 years at 8.5%"
+"Package with fuel held, CPI %",6.38,6.375361649999999,True,model arithmetic
+Fuel held saves city ₹/month,302.0,301.89838800000007,True,HCES 2023-24 arithmetic
+Fuel held saves village ₹/month,178.0,177.87666600000003,True,HCES 2023-24 arithmetic
+"Import cover, months",10.1,10.119860175141447,True,RBI reserves 11 Dec 2026 / FRED imports
+"Headroom over 9 months, $ bn",77.7,77.68750000000011,True,arithmetic
+"Headroom over 9.5 months, $ bn",43.0,43.00125000000003,True,arithmetic
+"₹30,000 cr per litre, ₹",2.1,2.097902097902098,True,"₹14,300 cr per ₹1 a litre, 2022 excise cut arithmetic"

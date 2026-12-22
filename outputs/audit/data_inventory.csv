@@ -1,0 +1,23 @@
+variable,description,unit,frequency,source,first,last,n_obs,internal_gaps,status,notes
+in_cpi,India headline CPI inflation,% y/y,Monthly,2001-2018 OECD MEI (CPI-IW based); 2019-2024 RBI Handbook CPI-C (base 2012); 2025 MOSPI (base 2012); 2026 MOSPI (base 2024),2000-01,2026-11,323,0.0,Available (spliced),Series changes definition twice: see cpi_consistency.csv
+brent,Brent crude,USD/bbl,Monthly,FRED / EIA (transcribed),2000-01,2026-11,323,0.0,Available,
+global_food_idx,World food price index,index,Monthly,FRED / IMF PFOODINDEXM,2000-01,2026-10,322,0.0,Available,Global proxy; not FAO index
+usdinr,USD/INR,INR per USD,Monthly,FRED EXINUS,2000-01,2026-11,323,0.0,Available,
+repo,RBI repo rate,%,Monthly (end-month from change dates),RBI / freefincal + Business Standard,2000-06,2026-11,318,0.0,Available,2000 auction rates excluded; Dec-2025 5.25 inferred (v2 note)
+fedfunds,US effective fed funds,%,Monthly,FRED FEDFUNDS,2000-01,2026-11,323,0.0,Available,
+in_food_cpi,India food inflation (CFPI / food & bev),% y/y,Monthly,RBI Handbook T238/T162; OECD CPI-C food index; MOSPI,2014-01,2026-11,141,14.0,Partial (2014+),Before 2014 Not Available
+fpi_eq,FPI net equity flows,INR crore,Monthly,RBI Handbook (NSDL),2019-04,2025-06,75,0.0,Partial (2019-04 to 2025-06),Before 2019-04 and after 2025-06 Not Available
+fpi_debt,FPI net debt flows,INR crore,Monthly,—,,,0,0.0,Not Available,NSDL/SEBI pages gave no numbers through this environment
+cad_pct_gdp,Current account balance (negative = deficit),% of GDP,Quarterly,FRED INDB6BLTT02STSAQ (OECD),1996Q2,2024Q4,115,0.0,Available to 2024-Q4,2025-26 Not Available
+credit_bn,Bank credit to private non-fin. sector,INR bn,Quarterly,FRED CRDQINBPABIS (BIS),1999Q1,2026Q1,109,0.0,Available,Quarterly only; monthly bank credit Not Available
+excise_petrol,Central excise on petrol/diesel,INR/litre,Irregular (change points),Business Standard/PTI 1-Aug-2022; Scroll 21-May-2022,,,0,0.0,Partial (documented points only),Monthly series Not Available; no interpolation
+retail_fuel_price,Retail petrol/diesel price,INR/litre,—,—,,,0,0.0,Not Available,
+monsoon_pct_lpa,SW monsoon rainfall,% of LPA,Annual,IMD (transcribed),2001,2026,25,,Available except 2023,2023 Not Available; must not be repeated monthly
+freight_idx,US PPI deep-sea freight (shipping cost proxy),index Jun1988=100,Monthly,FRED PCU483111483111P,2000-01,2026-11,323,0.0,Available,"US producer price proxy, not India-specific freight"
+m3,Broad money M3,INR bn,Monthly,FRED MYAGM3INM189N (IMF IFS),2000-01,2018-12,228,0.0,Partial (to 2018-12),2019+ Not Available (series discontinued)
+import_prices,India import price / unit value index,index,—,—,,,0,0.0,Not Available,
+employment,Unemployment / employment,%,—,—,,,0,0.0,Not Available,Needed for stage 8; PLFS not fetched
+rgdp,Real GDP,INR mn,Quarterly,FRED NGDPRNSAXDCINQ (IMF),2004Q2,2026Q3,90,0.0,Available,
+dxy_broad,US dollar broad index,index,Monthly,FRED DTWEXBGS,2006-01,2026-11,251,0.0,Partial (2006+),
+reserves_usd_mn,Forex reserves,USD mn,Monthly,FRED TRESEGINM052N,2000-01,2026-09,321,0.0,Available to 2026-09,
+ip,Industrial production index,index,Monthly,FRED (OECD),2000-01,2023-01,277,0.0,Partial (to 2023-01),

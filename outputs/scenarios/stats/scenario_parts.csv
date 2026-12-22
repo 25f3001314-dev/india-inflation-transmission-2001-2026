@@ -1,0 +1,61 @@
+scenario,h,part,effect,lo,hi,method,grade
+A,3,Brent +10%,0.03793284353590405,-0.0634678176498578,0.1393335047216659,joint LP (stage 3),Weak / Uncertain
+A,3,Rupee 2% weaker,0.03766690373676075,-0.07109357883622341,0.14642738630974492,joint LP (stage 3),Unsupported / Incorrect
+A,3,Domestic food +5 pp (12 m),1.83765,1.83765,1.83765,CPI-weight arithmetic (36.75%),Arithmetic (assumption)
+A,6,Brent +10%,0.06109658522388199,-0.08711816213238004,0.209311332580144,joint LP (stage 3),Weak / Uncertain
+A,6,Rupee 2% weaker,0.11226656105722155,-0.04161588345652267,0.26614900557096577,joint LP (stage 3),Unsupported / Incorrect
+A,6,Domestic food +5 pp (12 m),1.83765,1.83765,1.83765,CPI-weight arithmetic (36.75%),Arithmetic (assumption)
+A,12,Brent +10%,0.18944287141312494,0.025829281702519302,0.35305646112373057,joint LP (stage 3),Weak / Uncertain
+A,12,Rupee 2% weaker,0.1270937805067909,-0.0773543442389315,0.3315419052525133,joint LP (stage 3),Unsupported / Incorrect
+A,12,Domestic food +5 pp (12 m),0.0,0.0,0.0,CPI-weight arithmetic (36.75%),Arithmetic (assumption)
+A,24,Brent +10%,0.1046363528753124,-0.09992668198345919,0.30919938773408395,joint LP (stage 3),Weak / Uncertain
+A,24,Rupee 2% weaker,0.01729541493669405,-0.11053241009845106,0.14512323997183918,joint LP (stage 3),Unsupported / Incorrect
+A,24,Domestic food +5 pp (12 m),0.0,0.0,0.0,CPI-weight arithmetic (36.75%),Arithmetic (assumption)
+B,3,Fed +1 pp,-0.03302286487471532,-0.29525238261492137,0.22920665286549072,joint LP (stage 3),Weak / Uncertain
+B,6,Fed +1 pp,-0.062362556020078314,-0.4163681969311228,0.29164308489096613,joint LP (stage 3),Weak / Uncertain
+B,12,Fed +1 pp,-0.5774137071898399,-1.1490744272436166,-0.0057529871360632034,joint LP (stage 3),Weak / Uncertain
+B,24,Fed +1 pp,-0.5096030768473948,-1.0980613858738337,0.078855232179044,joint LP (stage 3),Weak / Uncertain
+C,3,"FPI outflow ₹50,000 cr",-0.18864488530878,-0.7479030275537524,0.3706132569361924,single-factor LP 2019-2025 (stage 1),Unsupported / Incorrect
+C,6,"FPI outflow ₹50,000 cr",0.07001171566567,-0.6733157043571625,0.8133391356885025,single-factor LP 2019-2025 (stage 1),Unsupported / Incorrect
+C,12,"FPI outflow ₹50,000 cr",-0.29962685678413,-0.8999322829047325,0.3006785693364726,single-factor LP 2019-2025 (stage 1),Unsupported / Incorrect
+C,24,"FPI outflow ₹50,000 cr",,,,single-factor LP 2019-2025 (stage 1): not estimable at this horizon,Not Available
+D,3,Reserves −10%,0.11499011486486667,-0.14969444065384563,0.37967467038357894,joint LP (stage 3),Unsupported / Incorrect
+D,6,Reserves −10%,0.033315901777683794,-0.35657488030032475,0.4232066838556923,joint LP (stage 3),Unsupported / Incorrect
+D,12,Reserves −10%,0.11856317700952135,-0.33675581846731295,0.5738821724863556,joint LP (stage 3),Unsupported / Incorrect
+D,24,Reserves −10%,-0.27145132332784133,-0.8286637972933089,0.28576115063762614,joint LP (stage 3),Unsupported / Incorrect
+E,3,Monsoon 90% of LPA,,,,"annual regression, next-year CPI (stage 1): not estimable at this horizon",Not Available
+E,3,Domestic food +5 pp (12 m),1.83765,1.83765,1.83765,CPI-weight arithmetic (36.75%),Arithmetic (assumption)
+E,6,Monsoon 90% of LPA,,,,"annual regression, next-year CPI (stage 1): not estimable at this horizon",Not Available
+E,6,Domestic food +5 pp (12 m),1.83765,1.83765,1.83765,CPI-weight arithmetic (36.75%),Arithmetic (assumption)
+E,12,Monsoon 90% of LPA,0.277916934044665,-1.0883350492723407,1.6441689173616707,"annual regression, next-year CPI (stage 1)",Unsupported / Incorrect
+E,12,Domestic food +5 pp (12 m),0.0,0.0,0.0,CPI-weight arithmetic (36.75%),Arithmetic (assumption)
+E,24,Monsoon 90% of LPA,,,,"annual regression, next-year CPI (stage 1): not estimable at this horizon",Not Available
+E,24,Domestic food +5 pp (12 m),0.0,0.0,0.0,CPI-weight arithmetic (36.75%),Arithmetic (assumption)
+F,3,Brent +10%,0.03793284353590405,-0.0634678176498578,0.1393335047216659,joint LP (stage 3),Weak / Uncertain
+F,3,Rupee 2% weaker,0.03766690373676075,-0.07109357883622341,0.14642738630974492,joint LP (stage 3),Unsupported / Incorrect
+F,3,Fed +1 pp,-0.03302286487471532,-0.29525238261492137,0.22920665286549072,joint LP (stage 3),Weak / Uncertain
+F,3,Reserves −10%,0.11499011486486667,-0.14969444065384563,0.37967467038357894,joint LP (stage 3),Unsupported / Incorrect
+F,3,Domestic food +5 pp (12 m),1.83765,1.83765,1.83765,CPI-weight arithmetic (36.75%),Arithmetic (assumption)
+F,3,"FPI outflow ₹50,000 cr",-0.18864488530878,-0.7479030275537524,0.3706132569361924,single-factor LP 2019-2025 (stage 1),Unsupported / Incorrect
+F,3,Monsoon 90% of LPA,,,,"annual regression, next-year CPI (stage 1): not estimable at this horizon",Not Available
+F,6,Brent +10%,0.06109658522388199,-0.08711816213238004,0.209311332580144,joint LP (stage 3),Weak / Uncertain
+F,6,Rupee 2% weaker,0.11226656105722155,-0.04161588345652267,0.26614900557096577,joint LP (stage 3),Unsupported / Incorrect
+F,6,Fed +1 pp,-0.062362556020078314,-0.4163681969311228,0.29164308489096613,joint LP (stage 3),Weak / Uncertain
+F,6,Reserves −10%,0.033315901777683794,-0.35657488030032475,0.4232066838556923,joint LP (stage 3),Unsupported / Incorrect
+F,6,Domestic food +5 pp (12 m),1.83765,1.83765,1.83765,CPI-weight arithmetic (36.75%),Arithmetic (assumption)
+F,6,"FPI outflow ₹50,000 cr",0.07001171566567,-0.6733157043571625,0.8133391356885025,single-factor LP 2019-2025 (stage 1),Unsupported / Incorrect
+F,6,Monsoon 90% of LPA,,,,"annual regression, next-year CPI (stage 1): not estimable at this horizon",Not Available
+F,12,Brent +10%,0.18944287141312494,0.025829281702519302,0.35305646112373057,joint LP (stage 3),Weak / Uncertain
+F,12,Rupee 2% weaker,0.1270937805067909,-0.0773543442389315,0.3315419052525133,joint LP (stage 3),Unsupported / Incorrect
+F,12,Fed +1 pp,-0.5774137071898399,-1.1490744272436166,-0.0057529871360632034,joint LP (stage 3),Weak / Uncertain
+F,12,Reserves −10%,0.11856317700952135,-0.33675581846731295,0.5738821724863556,joint LP (stage 3),Unsupported / Incorrect
+F,12,Domestic food +5 pp (12 m),0.0,0.0,0.0,CPI-weight arithmetic (36.75%),Arithmetic (assumption)
+F,12,"FPI outflow ₹50,000 cr",-0.29962685678413,-0.8999322829047325,0.3006785693364726,single-factor LP 2019-2025 (stage 1),Unsupported / Incorrect
+F,12,Monsoon 90% of LPA,0.277916934044665,-1.0883350492723407,1.6441689173616707,"annual regression, next-year CPI (stage 1)",Unsupported / Incorrect
+F,24,Brent +10%,0.1046363528753124,-0.09992668198345919,0.30919938773408395,joint LP (stage 3),Weak / Uncertain
+F,24,Rupee 2% weaker,0.01729541493669405,-0.11053241009845106,0.14512323997183918,joint LP (stage 3),Unsupported / Incorrect
+F,24,Fed +1 pp,-0.5096030768473948,-1.0980613858738337,0.078855232179044,joint LP (stage 3),Weak / Uncertain
+F,24,Reserves −10%,-0.27145132332784133,-0.8286637972933089,0.28576115063762614,joint LP (stage 3),Unsupported / Incorrect
+F,24,Domestic food +5 pp (12 m),0.0,0.0,0.0,CPI-weight arithmetic (36.75%),Arithmetic (assumption)
+F,24,"FPI outflow ₹50,000 cr",,,,single-factor LP 2019-2025 (stage 1): not estimable at this horizon,Not Available
+F,24,Monsoon 90% of LPA,,,,"annual regression, next-year CPI (stage 1): not estimable at this horizon",Not Available

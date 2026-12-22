@@ -1,0 +1,19 @@
+item,value,source
+reserve_headroom_over_9m_bn,77.69,own: reserves - 9 x average monthly imports
+worst_12m_fall_bn,105.7,"FRED reserves excl. gold, includes valuation"
+months_to_floor_at_2022_pace,8.8,own arithmetic
+worst_3m_fall_bn,70.5,"FRED reserves excl. gold, includes valuation"
+months_to_floor_at_late2024_pace,3.3,own arithmetic
+fuel_30k_pct_gdp,0.0825,"₹30,000 cr / nominal GDP ₹363.6 lakh cr (last 4 quarters)"
+food_measures_pct_gdp,0.055,"policy_levers.csv (food measures, fiscal cost)"
+rate_gap_pp_low,1.75,repo 6.00 (4 Dec 2026) - Fed upper 4.25 (9 Dec 2026)
+rate_gap_pp_high,2.0,repo 6.00 - Fed lower 4.00
+credit_growth_per_25bp_pp,-0.539,"own quarterly LP, 12 m (policy_levers.csv)"
+emi_per_10L_per_25bp_rs,158.9,household_impact.csv
+eblr_share_floating_loans_pct_jun2026,68.2,RBI press release 30 Sep 2026
+mclr_share_floating_loans_pct_jun2026,29.6,RBI press release 30 Sep 2026
+sbi_eblr_new_pct,8.65,Free Press Journal 15 Dec 2026 (from 8.15)
+sbi_rllr_new_pct,8.25,Free Press Journal 15 Dec 2026 (from 7.75)
+gsec10_22dec2026_pct,7.26,Trading Economics 22 Dec 2026
+fy27_fiscal_deficit_target_pct,4.3,PIB 1 Feb 2026
+japan_bsa_bn,75.0,RBI press release 2 Mar 2026 (effective 28 Feb 2026)
