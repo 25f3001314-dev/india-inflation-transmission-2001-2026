@@ -2,7 +2,7 @@
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/25f3001314-dev/india-inflation-transmission-2001-2026/blob/main/notebook.ipynb)
 
-A unified mathematical and econometric investigation prepared by **Team Chankya (IIT Madras)** for the **Arthat 6.0 Case Study Competition, IIM Kashipur**. Author: Ashutosh Shri Mishra.
+A unified mathematical and econometric investigation prepared by **Team Chankya (IIT Madras)** for the **Arthat 6.0 Case Study Competition, IIM Kashipur**. Team: Ashutosh Shri Mishra (Team Leader), Purnendu Shukla, Shubharup Ganguly.
 
 
 ## The question

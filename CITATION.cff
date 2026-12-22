@@ -5,7 +5,13 @@ abstract: "A unified mathematical and econometric investigation of whether US Fe
 authors:
   - family-names: "Mishra"
     given-names: "Ashutosh Shri"
-    affiliation: "IIT Madras (BS in Data Science and Applications), Team Chankya"
+    affiliation: "IIT Madras, Team Chankya (Team Leader)"
+  - family-names: "Shukla"
+    given-names: "Purnendu"
+    affiliation: "Team Chankya"
+  - family-names: "Ganguly"
+    given-names: "Shubharup"
+    affiliation: "Team Chankya"
 date-released: 2026-12-22
 license: MIT
 keywords: [inflation, India, monetary policy, RBI, Federal Reserve, local projections, exchange rate pass-through]
